@@ -1,6 +1,5 @@
 Here's a little sample of some code I used to enable keyboard input to test a game.
 
-`
 #!/usr/bin/python
 from ple import PLE
 from ple.games.pong import Pong
@@ -33,7 +32,6 @@ for f in range(nb_frames):
     p.act(action)
     time.sleep(.05)
 
-`
 
 I've used Pong for an example.
 
