@@ -41,3 +41,18 @@ I've used Pong for an example.
 First print statement prints out the int value for the available actions, these match up with pygame constants for various keys. For Pong this outputs "[119, 115, None]" which matches the w and s keyboard keys. As you press a key, the event is caught and the key passed to ple for the next action. This event trigger also prints the action, as an int, to show which key is pressed. p.act(action) takes the action, and time.sleep(.05) makes the game run at 20fps.
 
 I'm sure there is a reference somewhere for the pygame key constant integer values [citation needed], or you can peak in the game's source for the constant name if you can't figure what an action key is.
+
+For each game, changing the lines with "Pong" will allow for running the game:
+
+For example with PuckWorld...
+
+.Running Other Games
+[source,python]
+----
+from ple.games.puckworld import PuckWorld
+
+game = PuckWorld(width=400, height=300)
+----
+
+
+One last note: Most games seem to utilize WASD for the actions, I recommend trying those keys first.
