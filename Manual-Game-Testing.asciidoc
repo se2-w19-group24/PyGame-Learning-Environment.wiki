@@ -7,8 +7,9 @@ Here's a little sample of some code I used to enable keyboard input to test a ga
 from ple import PLE
 from ple.games.pong import Pong
 import pygame, time, sys
+from pygame.locals import *
 
-game = Pong(300,200,11)
+game = Pong(width=300, height=200)
 
 p=PLE(game, fps=30, display_screen=True, force_fps=True)
 p.init()
